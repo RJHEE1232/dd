@@ -1260,3 +1260,5 @@
 [2026-12-29 00:47:51] gpt   gpt-5.6-sol     -> [✘] HTTP 404: {"error":{"code":"model_not_found","message":"Model gpt-5.6-sol is not configured for any group available to this request (request id: 202612290047512347608428268d9d68FukbnjP)","type":"new_api_error"}
 [2026-12-29 08:10:35] claude claude-fable-5 -> [✘] HTTP ERR: fetch failed
 [2026-12-29 08:10:46] gpt   gpt-5.6-sol     -> [✘] HTTP ERR: fetch failed
+[2026-12-29 16:51:47] claude claude-fable-5 -> [✘] HTTP 503: {"error":{"code":"model_not_found","message":"No available channel for model claude-fable-5 under group default (distributor) (request id: 202612291651469677454038268d9d6npFAG4kB)","type":"new_api_err
+[2026-12-29 16:51:48] gpt   gpt-5.6-sol     -> [✘] HTTP 404: {"error":{"code":"model_not_found","message":"Model gpt-5.6-sol is not configured for any group available to this request (request id: 202612291651480058381408268d9d6Fb37EcBn)","type":"new_api_error"}
